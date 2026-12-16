@@ -41,7 +41,9 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | 5 | Thu Nov 12 | start of class; ABC (Nov 3) and the machine-learning introduction (Nov 10) |
 | 6 | Tue Dec 1 | start of class, 15 min; the whole term's toolkit (no transformers or LLMs) |
 
-## Exams and capstone
+## Midterm and capstone
+
+There is no separate final exam. The capstone is the final part of the grade: video 20%, notebook + lightning talk 20%.
 
 | Item | Date |
 |---|---|
@@ -51,8 +53,6 @@ Short, written, closed-everything, at the start of class, roughly every other we
 | Capstone notebook and recorded video due | Mon Dec 7, Noon |
 | Capstone lightning talks, first eight (4 min, 3 slides max, work in progress is fine; slides go in the shared deck in `LIGHTNING_TALKS.md`) | Thu Dec 3, in class |
 | Capstone lightning talks, remaining ten | Tue Dec 8, class on Zoom (go.illinois.edu/gsn) |
-| Final take-home posted | Wed Dec 9 |
-| Final take-home due | Tue Dec 15, Noon |
 
 ## Other dates
 

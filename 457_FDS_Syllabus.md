@@ -94,7 +94,7 @@ Gaussian processes and dimensionality reduction.
 ## Working with AI: the ground rules
 
 Using AI assistants (Copilot, Claude, ChatGPT, Gemini, or whatever ships next
-month) is **allowed and expected** on all labs and take-home exams. Professional research in 2026 involves these tools, and "realistic
+month) is **allowed and expected** on all labs, the take-home midterm and the capstone. Professional research in 2026 involves these tools, and "realistic
 research conditions," the founding ethos of this course, now includes them.
 The University provides every student free access to Microsoft Copilot, so
 every assignment is designed to be completable with free-tier tools; no one
@@ -119,7 +119,7 @@ The rules:
 
 Your grade combines two tracks. **Track A** (quizzes) is done
 live and AI-free, and certifies the statistical reasoning you carry in your
-own head. **Track B** (labs, take-home exam components, the capstone) is
+own head. **Track B** (labs, the take-home midterm, the capstone) is
 open-book, open-AI, and documented, and certifies that you can do, and stand
 behind, a real analysis. You need both to do well; neither can be delegated to
 a machine. Attendance is at your own discretion. Extra credit is rare; the
@@ -138,8 +138,10 @@ office hours.
 | Labs (roughly weekly, AI-in-the-loop, documented) | 25% |
 | In-class quizzes (short, written, AI-free) | 15% |
 | Midterm (take-home, graded like a lab) | 20% |
-| Final (take-home, graded like a lab) | 20% |
-| Capstone (notebook, video & lightning talk) | 20% |
+| Capstone video | 20% |
+| Capstone notebook & lightning talk | 20% |
+
+There is no separate final exam. The capstone is the final part of the grade (40% in all).
 
 **Labs** (roughly ten, equally weighted). Each lab hands you a dataset generated specifically for you: your data, your
 noise, your truth. Your grade depends on recovering parameters you cannot look
@@ -179,7 +181,7 @@ syllabus.
 
 ### Assignment and exam policies
 
-Labs and the take-home midterm and final are open book, open
+Labs, the take-home midterm and the capstone are open book, open
 AI (documented, per the ground rules above). You may work in groups, and may
 discuss the assignments and ways to tackle them, but you must write/code your
 solution independently and run your analysis on your own dataset. Your data
@@ -195,8 +197,8 @@ Wednesday.
 
 Quizzes (roughly six, equally weighted) are brief written checks (10–15 minutes) at the start of class, closed-everything, roughly every other week, covering the reasoning behind what we've done: reading a corner plot, or saying why an estimator misbehaves. No computation, no AI, no notes: these certify what you carry in your own head.
 
-The midterm and final will be posted online, and will be
-due by Noon six days later (for the final, Dec 15, during finals week). If you have a
+The midterm will be posted online, and will be
+due by Noon six days later. There is no separate final exam. If you have a
 conflict with the exam dates, please contact me as soon as possible. Make up
 examinations will have different questions. Exams include all material covered
 prior, and will require a more substantial time commitment than the weekly
@@ -300,8 +302,7 @@ that, tell me early.
 - Nov. 24 & 26, 2026: Fall break, no class
 - Dec. 3 & 8, 2026: Capstone lightning talks in class
 - Dec. 7, 2026: Capstone notebooks & videos due by Noon
-- Dec. 9, 2026: Last day of instruction
-- Dec. 9, 2026: Final take-home posted (due Dec. 15 by Noon)
+- Dec. 9, 2026: Last day of instruction (no separate final exam)
 
 ## Class schedule, Fall 2026 (subject to revision)
 
@@ -355,6 +356,5 @@ substitute or held on Zoom; watch your email for the arrangements each week.
   course taught you to the machine itself (Tue and the first half of Thu).
   **First nine lightning talks Thu Dec 3; capstone notebooks & videos due Mon
   Dec 7 by Noon.**
-- **Dec 8** *(travel; class on Zoom)* — Remaining nine lightning talks; course wrap. **Final posted Dec 9.**
-- **Dec 15** — Final take-home due by Noon (finals
-  period; grades are due to the Registrar Dec 22).
+- **Dec 8** *(travel; class on Zoom)* — Remaining nine lightning talks; course wrap. No separate final exam; the capstone is the final part of the grade
+  (grades are due to the Registrar Dec 22).
